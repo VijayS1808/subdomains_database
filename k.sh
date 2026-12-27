@@ -8,4 +8,6 @@ rm list
 
 wc sub.txt
 
-ghupdate
+githubupdate
+
+echo "done ---- $1  " | notify
