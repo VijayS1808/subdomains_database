@@ -1,6 +1,5 @@
 https://id-payment-link-staging.internal.fazz.com
 https://fazz.com
-
 https://invoice-staging.internal.fazz.com
 https://invoice.fazz.com
 https://id-payment-link.fazz.com
