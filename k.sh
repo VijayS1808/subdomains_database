@@ -3,10 +3,10 @@ echo "$1" | subdog --silent | tee -a list
 
 
 subfaster -d $1 -silent | tee -a list
-cat list | uniq | sort -u | httpx --mc 200 -t 300 | tee -a sub.txt
+cat list | uniq | sort -u | httpx --mc 200 -t 300 | tee -a sub1.txt
 rm list
 
-wc sub.txt
+wc sub1.txt
 
 githubupdate
 
